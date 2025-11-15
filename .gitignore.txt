@@ -1,0 +1,15 @@
+# OS & temp
+Thumbs.db
+.DS_Store
+*.log
+*.tmp
+
+# Node
+node_modules/
+
+# clasp / auth
+.clasprc.json
+
+# IDE
+.vscode/
+.idea/
